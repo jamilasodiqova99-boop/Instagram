@@ -1,0 +1,6 @@
+{
+  "name": "Instagram Clone",
+  "description": "A pixel-perfect, highly interactive visual and functional clone of Instagram Web featuring feed, stories, messaging, notifications, profile, search, and content creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
